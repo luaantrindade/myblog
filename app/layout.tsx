@@ -52,9 +52,9 @@ export const metadata: Metadata = {
     images: ["/og-image.png"],
   },
   icons: {
-    icon: "/luan-logo.svg",
-    shortcut: "/luan-logo.svg",
-    apple: "/luan-logo.svg",
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
+    apple: "/favicon.svg",
   },
 };
 
