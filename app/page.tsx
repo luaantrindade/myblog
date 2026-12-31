@@ -9,7 +9,7 @@ export default function HomePage() {
     <div className="home-page">
       <section className="hero-section page-width" id="home">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-dot" /> Field notes from Dublin, Ireland</p>
+          <p className="eyebrow"><span className="eyebrow-dot" /> Field notes from Dublin, Ireland — testing deploy</p>
           <h1>
             Making the complicated things work <em>better.</em>
           </h1>
